@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-13T04:43:26.428Z",
+  "updatedAt": "2026-12-13T21:59:04.949Z",
   "genshin": {
     "uid": "815953629",
     "nickname": "️️️️️️️",
     "signature": "Tích Nguyên Thạch Cho Skirk UwU",
     "level": 60,
     "worldLevel": 9,
-    "achievements": 1321,
-    "abyss": "10-3",
+    "achievements": 1322,
+    "abyss": "12-3",
     "theater": "",
     "friendship": 37,
     "characters": [
@@ -141,12 +141,12 @@
         "icon": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1101.png"
       },
       {
-        "name": "Robin",
+        "name": "Aeon ★ Aha",
         "level": 80,
         "rarity": 5,
-        "element": "Physical",
-        "eidolon": 2,
-        "icon": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1309.png"
+        "element": "Quantum",
+        "eidolon": 0,
+        "icon": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/master/icon/character/1511.png"
       }
     ]
   }
